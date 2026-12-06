@@ -9,7 +9,7 @@ import java.util.stream.Collectors;
 /**
  * Отчёт «доля пройденных уроков по курсам» на Stream API.
  *
- * Выдан как есть. Урок 20: перенести в Kotlin на операциях коллекций, без
+ * Выдан как есть. Урок 21: перенести в Kotlin на операциях коллекций, без
  * {@code stream()} и {@code Optional}; Java-файл удалить.
  */
 public class ProgressReportService {

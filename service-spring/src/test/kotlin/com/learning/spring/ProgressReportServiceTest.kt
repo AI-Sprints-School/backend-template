@@ -10,7 +10,7 @@ import kotlin.test.assertEquals
 import kotlin.test.assertNull
 
 /**
- * Урок 20: отчёт прогресса. Тест работает и с Java-сервисом на Stream API, и с Kotlin-версией
+ * Урок 21: отчёт прогресса. Тест работает и с Java-сервисом на Stream API, и с Kotlin-версией
  * в том же пакете `legacy` (записи `ProgressEntry`, `CourseProgress` остаются как есть).
  * `topCourse` вызывается через рефлексию: у Java он возвращает `Optional`, у Kotlin-версии — `CourseProgress?`.
  */

@@ -13,7 +13,7 @@ plugins {
     kotlin("jvm")
     // allopen для @Component/@Service/@Configuration/@Transactional и т.п. (урок 8 курса)
     id("org.jetbrains.kotlin.plugin.spring") version "2.4.20"
-    // no-arg конструктор для @Entity (урок 8 курса)
+    // no-arg конструктор для @Entity и открытые (не final) классы @Entity/@MappedSuperclass/@Embeddable — с Kotlin 2.3.20 плагин подключает ещё и all-open с набором JPA (урок 8 курса)
     id("org.jetbrains.kotlin.plugin.jpa") version "2.4.20"
     id("org.springframework.boot") version "4.1.2"
     id("com.adarshr.test-logger")

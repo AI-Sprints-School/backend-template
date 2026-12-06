@@ -14,7 +14,7 @@ class PortCompletenessTest {
     @Test
     void readmeHasPortingTable() throws IOException {
         List<List<String>> rows = tableRows(Path.of("README.md"), "Конструкция Kotlin");
-        assertTrue(rows.size() >= 6, "в README.md таблица «Kotlin → Java»: нужно не меньше 6 строк, сейчас " + rows.size());
+        assertTrue(rows.size() >= 8, "в README.md таблица «Kotlin → Java»: нужно не меньше 8 строк, сейчас " + rows.size());
         rows.forEach(r -> assertEquals(3, r.size()));
         rows.forEach(r -> r.forEach(cell -> assertFalse(cell.isBlank(), "пустая ячейка в таблице переноса")));
     }
