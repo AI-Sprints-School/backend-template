@@ -13,7 +13,7 @@ FROM (VALUES
     ('Kotlin для Android разработчиков', 'Полный курс по разработке Android приложений на Kotlin', 'Изучите основы Kotlin и Android разработки', 'https://picsum.photos/400/300', 2990.00, 3990.00, 40, 'BEGINNER', true),
     ('Advanced Android Architecture', 'Изучите современные архитектурные паттерны', 'MVVM, Clean Architecture, Dependency Injection', 'https://picsum.photos/401/300', 3990.00, 4990.00, 30, 'ADVANCED', true),
     ('Jetpack Compose для начинающих', 'Создавайте современные UI с Jetpack Compose', 'Декларативный UI, State, Navigation', 'https://picsum.photos/402/300', 2490.00, 2990.00, 25, 'INTERMEDIATE', true),
-    -- Только кириллица: слаг из латиницы и цифр пустой — материал урока 19 (service-spring/…/legacy/SlugGenerator.java)
+    -- Только кириллица: слаг из латиницы и цифр пустой — материал урока 20 (service-spring/…/legacy/SlugGenerator.java)
     ('Основы программирования', 'Первый шаг в разработке: переменные, ветвления, циклы', 'Переменные, ветвления, циклы', 'https://picsum.photos/403/300', 1990.00, 2490.00, 20, 'BEGINNER', true)
 ) AS v(title, description, short_description, thumbnail_url, price, original_price, duration, difficulty, is_published)
 WHERE NOT EXISTS (SELECT 1 FROM courses c WHERE c.title = v.title);

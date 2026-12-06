@@ -7,7 +7,7 @@ import kotlin.test.assertEquals
 import kotlin.test.assertTrue
 
 /**
- * Урок 19: генератор слага. Тест вызывает `SlugGenerator.slugify(...)` и работает и с выданным
+ * Урок 20: генератор слага. Тест вызывает `SlugGenerator.slugify(...)` и работает и с выданным
  * Java-классом, и с Kotlin-версией (`object SlugGenerator` в том же пакете `legacy`).
  * Контракт Kotlin-версии: возвращает `String`, не `null`; название без латинских букв и цифр — `untitled`.
  */

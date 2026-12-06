@@ -7,7 +7,7 @@ package lesson05;
 public class Course {
 
     // TODO урок 5: private-поля (id — final, сеттера у id нет), конструктор
-    // (id, title) с проверкой title (null или пустой — IllegalArgumentException),
+    // (id, title) с проверкой title (null, пустой или из одних пробелов — IllegalArgumentException),
     // геттеры getId, getTitle, getRating, сеттер setRating (0..5, иначе
     // IllegalArgumentException). Сеттер setTitle по желанию.
 
